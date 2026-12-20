@@ -7,13 +7,13 @@ name = "rat-control-panel"
 version = "2.0.0"
 description = "Modern Remote Administration Tool with enterprise security"
 authors = [{name = "RAT Team", email = "team@example.com"}]
-license = {text = "MIT"}
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 readme = "README.md"
 requires-python = ">=3.9"
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: System Administrators",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",

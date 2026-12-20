@@ -4,7 +4,7 @@
   <img src="docs/images/logo.png" alt="RAT Control Panel Logo" width="200"/>
 
   [![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](https://github.com/your-repo/rat-control-panel)
-  [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+  [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
   [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://python.org)
   [![React](https://img.shields.io/badge/react-18.2+-blue.svg)](https://reactjs.org)
   [![Docker](https://img.shields.io/badge/docker-supported-blue.svg)](https://docker.com)
@@ -328,7 +328,7 @@ make clean      # Clean up containers and volumes
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License) - see the [LICENSE](LICENSE) file for details.
 
 ## ⚠️ Legal Notice
 

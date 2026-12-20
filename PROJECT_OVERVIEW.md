@@ -81,7 +81,7 @@ rat-control-panel-v2/
 ├── .env.example                 # Environment template
 ├── .gitignore                   # Git ignore rules
 ├── README.md                    # Main documentation
-├── LICENSE                      # MIT License
+├── LICENSE                      # MITNC-1.0 License
 ├── CHANGELOG.md                 # Version history
 └── PROJECT_OVERVIEW.md          # This file
 ```
